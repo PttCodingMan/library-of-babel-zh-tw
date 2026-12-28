@@ -63,3 +63,7 @@ node test.js
 ```
 
 > 注意：改動 `src/core.js` 裡的字集順序、種子或置亂函數，會讓所有既有位址失效。
+
+## 授權
+
+[MIT](LICENSE)
